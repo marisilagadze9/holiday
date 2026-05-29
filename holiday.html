@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dream Vacation - Maldives</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:url("https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1920")
+    center/cover no-repeat fixed;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.5);
+    min-height:100vh;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+    text-shadow:0 0 20px black;
+}
+
+.hero p{
+    font-size:24px;
+    width:60%;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 35px;
+    background:#00d4ff;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:#00a2ff;
+}
+
+/* Section */
+
+.section{
+    padding:80px 10%;
+}
+
+.section h2{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    backdrop-filter:blur(10px);
+    background:rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:30px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00eaff;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:20px;
+    line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <section class="hero">
+        <h1>Maldives</h1>
+        <p>My Dream Vacation Destination</p>
+        <a href="#about" class="btn">Explore</a>
+    </section>
+
+    <section class="section" id="about">
+        <h2>About Maldives</h2>
+
+        <div class="about">
+            The Maldives is a tropical paradise in the Indian Ocean.
+            It is famous for crystal-clear water, luxury resorts,
+            white sandy beaches and unforgettable sunsets.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Top Attractions</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🏝 Overwater Villas</h3>
+                <p>Luxury villas built above the turquoise ocean.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤿 Scuba Diving</h3>
+                <p>Explore colorful coral reefs and tropical fish.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌅 Sunset Cruises</h3>
+                <p>Enjoy magical sunsets in the Indian Ocean.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Gallery</h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1578922746465-3a80a228f223?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1540202404-a2f29016b523?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200">
+
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Why I Want To Visit Maldives</h2>
+
+        <div class="about">
+            Maldives is my dream destination because of its beautiful
+            beaches, crystal-clear water and peaceful atmosphere.
+            I would love to relax near the ocean, explore marine life
+            and enjoy the breathtaking views.
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
